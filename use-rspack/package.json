@@ -1,0 +1,40 @@
+{
+  "name": "@lancekee/vant-area-data",
+  "version": "2.1.2",
+  "description": "Vant 省市区数据",
+  "type": "module",
+  "main": "dist/index.cjs",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "sideEffects": false,
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "tsc && rspack build -w",
+    "build": "rspack build && tsc"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zlx01/vant-area-data.git"
+  },
+  "author": "lancekee",
+  "license": "MIT",
+  "devDependencies": {
+    "@rspack/cli": "^2.1.7",
+    "@rspack/core": "^2.1.7",
+    "typescript": "^5.9.3"
+  }
+}
