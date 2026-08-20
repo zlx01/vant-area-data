@@ -1,14 +1,8 @@
 {
   "compilerOptions": {
     "strict": true,
-    // target 负责语法降级
     "target": "ES2015",
-    // lib 告诉 TS 哪些运行时 API 存在
-    "lib": ["esnext", "dom"],
-    // 以下三个字段跟 rslib 的配置重合
-    // "rootDir": "./src",
-    // "outDir": "./dist",
-    // "declaration": true
+    "lib": ["esnext", "dom"]
   },
   "include": ["src"]
 }
